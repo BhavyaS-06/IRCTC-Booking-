@@ -1,0 +1,572 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IRCTC Train Ticket Booking</title>
+
+    <link rel="stylesheet" href="booking.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <h1>IRCTC Train Ticket Booking </h1>
+    </header>
+
+    <!-- Booking Card -->
+    <div class="booking-container">
+
+        <h2>Book Your Ticket</h2>
+
+        <form id="bookingForm">
+
+            <!-- Passenger Name -->
+            <div class="input-group">
+                <label>Passenger Name</label>
+                <input
+                    type="text"
+                    id="name"
+                    placeholder="Enter Your Name"
+                    required>
+            </div>
+
+            <!-- Row 1 -->
+            <div class="row">
+
+                <div class="input-group">
+
+                    <label>From Station</label>
+
+                    <select id="from" required>
+
+                        <option value="">Select Station</option>
+<!-- Tamil Nadu -->
+<option>Chennai Central (MAS)</option>
+<option>Chennai Egmore (MS)</option>
+<option>Tambaram (TBM)</option>
+<option>Katpadi Junction (KPD)</option>
+<option>Villupuram Junction (VM)</option>
+<option>Salem Junction (SA)</option>
+<option>Erode Junction (ED)</option>
+<option>Coimbatore Junction (CBE)</option>
+<option>Tiruchirappalli Junction (TPJ)</option>
+<option>Madurai Junction (MDU)</option>
+<option>Tirunelveli Junction (TEN)</option>
+<option>Nagercoil Junction (NCJ)</option>
+<option>Rameswaram (RMM)</option>
+
+<!-- Karnataka -->
+<option>Bengaluru City Junction (SBC)</option>
+<option>Yesvantpur Junction (YPR)</option>
+<option>Mysuru Junction (MYS)</option>
+<option>Hubballi Junction (UBL)</option>
+<option>Mangaluru Junction (MAJN)</option>
+
+<!-- Kerala -->
+<option>Thiruvananthapuram Central (TVC)</option>
+<option>Kollam Junction (QLN)</option>
+<option>Ernakulam Junction (ERS)</option>
+<option>Thrissur (TCR)</option>
+<option>Kozhikode (CLT)</option>
+
+<!-- Andhra Pradesh -->
+<option>Vijayawada Junction (BZA)</option>
+<option>Visakhapatnam Junction (VSKP)</option>
+<option>Tirupati (TPTY)</option>
+<option>Guntur Junction (GNT)</option>
+<option>Nellore (NLR)</option>
+
+<!-- Telangana -->
+<option>Secunderabad Junction (SC)</option>
+<option>Hyderabad Deccan (HYB)</option>
+<option>Kazipet Junction (KZJ)</option>
+<option>Warangal (WL)</option>
+
+<!-- Maharashtra -->
+<option>Mumbai CSMT (CSMT)</option>
+<option>Mumbai Central (MMCT)</option>
+<option>Dadar (DR)</option>
+<option>Lokmanya Tilak Terminus (LTT)</option>
+<option>Pune Junction (PUNE)</option>
+<option>Nagpur Junction (NGP)</option>
+<option>Nashik Road (NK)</option>
+
+<!-- Gujarat -->
+<option>Ahmedabad Junction (ADI)</option>
+<option>Vadodara Junction (BRC)</option>
+<option>Surat (ST)</option>
+<option>Rajkot Junction (RJT)</option>
+<option>Bhavnagar Terminus (BVC)</option>
+
+<!-- Rajasthan -->
+<option>Jaipur Junction (JP)</option>
+<option>Jodhpur Junction (JU)</option>
+<option>Ajmer Junction (AII)</option>
+<option>Udaipur City (UDZ)</option>
+<option>Kota Junction (KOTA)</option>
+
+<!-- Delhi -->
+<option>New Delhi (NDLS)</option>
+<option>Old Delhi (DLI)</option>
+<option>Hazrat Nizamuddin (NZM)</option>
+<option>Anand Vihar Terminal (ANVT)</option>
+
+<!-- Uttar Pradesh -->
+<option>Lucknow Junction (LJN)</option>
+<option>Kanpur Central (CNB)</option>
+<option>Prayagraj Junction (PRYJ)</option>
+<option>Varanasi Junction (BSB)</option>
+<option>Gorakhpur Junction (GKP)</option>
+<option>Agra Cantt (AGC)</option>
+<option>Mathura Junction (MTJ)</option>
+
+<!-- Bihar -->
+<option>Patna Junction (PNBE)</option>
+<option>Gaya Junction (GAYA)</option>
+<option>Muzaffarpur Junction (MFP)</option>
+<option>Bhagalpur Junction (BGP)</option>
+
+<!-- West Bengal -->
+<option>Howrah Junction (HWH)</option>
+<option>Sealdah (SDAH)</option>
+<option>Kolkata (KOAA)</option>
+<option>Asansol Junction (ASN)</option>
+<option>New Jalpaiguri (NJP)</option>
+
+<!-- Odisha -->
+<option>Bhubaneswar (BBS)</option>
+<option>Cuttack (CTC)</option>
+<option>Puri (PURI)</option>
+<option>Sambalpur (SBP)</option>
+
+<!-- Madhya Pradesh -->
+<option>Bhopal Junction (BPL)</option>
+<option>Itarsi Junction (ET)</option>
+<option>Jabalpur Junction (JBP)</option>
+<option>Gwalior Junction (GWL)</option>
+<option>Indore Junction (INDB)</option>
+
+<!-- Chhattisgarh -->
+<option>Raipur Junction (R)</option>
+<option>Bilaspur Junction (BSP)</option>
+<option>Durg Junction (DURG)</option>
+
+<!-- Jharkhand -->
+<option>Ranchi Junction (RNC)</option>
+<option>Tatanagar Junction (TATA)</option>
+<option>Dhanbad Junction (DHN)</option>
+
+<!-- Punjab -->
+<option>Amritsar Junction (ASR)</option>
+<option>Ludhiana Junction (LDH)</option>
+<option>Jalandhar City (JUC)</option>
+
+<!-- Haryana -->
+<option>Ambala Cantt Junction (UMB)</option>
+<option>Panipat Junction (PNP)</option>
+
+<!-- Assam -->
+<option>Guwahati (GHY)</option>
+<option>Dibrugarh (DBRG)</option>
+<option>Silchar (SCL)</option>
+
+<!-- Jammu & Kashmir -->
+<option>Jammu Tawi (JAT)</option>
+<option>Shri Mata Vaishno Devi Katra (SVDK)</option>
+
+<!-- Uttarakhand -->
+<option>Dehradun (DDN)</option>
+<option>Haridwar Junction (HW)</option>
+
+<!-- Goa -->
+<option>Madgaon Junction (MAO)</option>
+<option>Vasco da Gama (VSG)</option>
+                    </select>
+
+                </div>
+
+                <div class="input-group">
+
+                    <label>Destination</label>
+
+                   <select id="to" required>
+
+    <option value="">Select Destination</option>
+
+    <!-- Tamil Nadu -->
+    <option>Chennai Central (MAS)</option>
+    <option>Chennai Egmore (MS)</option>
+    <option>Tambaram (TBM)</option>
+    <option>Katpadi Junction (KPD)</option>
+    <option>Villupuram Junction (VM)</option>
+    <option>Salem Junction (SA)</option>
+    <option>Erode Junction (ED)</option>
+    <option>Coimbatore Junction (CBE)</option>
+    <option>Tiruchirappalli Junction (TPJ)</option>
+    <option>Madurai Junction (MDU)</option>
+    <option>Tirunelveli Junction (TEN)</option>
+    <option>Nagercoil Junction (NCJ)</option>
+    <option>Rameswaram (RMM)</option>
+
+    <!-- Karnataka -->
+    <option>Bengaluru City Junction (SBC)</option>
+    <option>Yesvantpur Junction (YPR)</option>
+    <option>Mysuru Junction (MYS)</option>
+    <option>Hubballi Junction (UBL)</option>
+    <option>Mangaluru Junction (MAJN)</option>
+
+    <!-- Kerala -->
+    <option>Thiruvananthapuram Central (TVC)</option>
+    <option>Kollam Junction (QLN)</option>
+    <option>Ernakulam Junction (ERS)</option>
+    <option>Thrissur (TCR)</option>
+    <option>Kozhikode (CLT)</option>
+
+    <!-- Andhra Pradesh -->
+    <option>Vijayawada Junction (BZA)</option>
+    <option>Visakhapatnam Junction (VSKP)</option>
+    <option>Tirupati (TPTY)</option>
+    <option>Guntur Junction (GNT)</option>
+    <option>Nellore (NLR)</option>
+
+    <!-- Telangana -->
+    <option>Secunderabad Junction (SC)</option>
+    <option>Hyderabad Deccan (HYB)</option>
+    <option>Kazipet Junction (KZJ)</option>
+    <option>Warangal (WL)</option>
+
+    <!-- Maharashtra -->
+    <option>Mumbai CSMT (CSMT)</option>
+    <option>Mumbai Central (MMCT)</option>
+    <option>Dadar (DR)</option>
+    <option>Lokmanya Tilak Terminus (LTT)</option>
+    <option>Pune Junction (PUNE)</option>
+    <option>Nagpur Junction (NGP)</option>
+    <option>Nashik Road (NK)</option>
+
+    <!-- Gujarat -->
+    <option>Ahmedabad Junction (ADI)</option>
+    <option>Vadodara Junction (BRC)</option>
+    <option>Surat (ST)</option>
+    <option>Rajkot Junction (RJT)</option>
+    <option>Bhavnagar Terminus (BVC)</option>
+
+    <!-- Rajasthan -->
+    <option>Jaipur Junction (JP)</option>
+    <option>Jodhpur Junction (JU)</option>
+    <option>Ajmer Junction (AII)</option>
+    <option>Udaipur City (UDZ)</option>
+    <option>Kota Junction (KOTA)</option>
+
+    <!-- Delhi -->
+    <option>New Delhi (NDLS)</option>
+    <option>Old Delhi (DLI)</option>
+    <option>Hazrat Nizamuddin (NZM)</option>
+    <option>Anand Vihar Terminal (ANVT)</option>
+
+    <!-- Uttar Pradesh -->
+    <option>Lucknow Junction (LJN)</option>
+    <option>Kanpur Central (CNB)</option>
+    <option>Prayagraj Junction (PRYJ)</option>
+    <option>Varanasi Junction (BSB)</option>
+    <option>Gorakhpur Junction (GKP)</option>
+    <option>Agra Cantt (AGC)</option>
+    <option>Mathura Junction (MTJ)</option>
+
+    <!-- Bihar -->
+    <option>Patna Junction (PNBE)</option>
+    <option>Gaya Junction (GAYA)</option>
+    <option>Muzaffarpur Junction (MFP)</option>
+    <option>Bhagalpur Junction (BGP)</option>
+
+    <!-- West Bengal -->
+    <option>Howrah Junction (HWH)</option>
+    <option>Sealdah (SDAH)</option>
+    <option>Kolkata (KOAA)</option>
+    <option>Asansol Junction (ASN)</option>
+    <option>New Jalpaiguri (NJP)</option>
+
+    <!-- Odisha -->
+    <option>Bhubaneswar (BBS)</option>
+    <option>Cuttack (CTC)</option>
+    <option>Puri (PURI)</option>
+    <option>Sambalpur (SBP)</option>
+
+    <!-- Madhya Pradesh -->
+    <option>Bhopal Junction (BPL)</option>
+    <option>Itarsi Junction (ET)</option>
+    <option>Jabalpur Junction (JBP)</option>
+    <option>Gwalior Junction (GWL)</option>
+    <option>Indore Junction (INDB)</option>
+
+    <!-- Chhattisgarh -->
+    <option>Raipur Junction (R)</option>
+    <option>Bilaspur Junction (BSP)</option>
+    <option>Durg Junction (DURG)</option>
+
+    <!-- Jharkhand -->
+    <option>Ranchi Junction (RNC)</option>
+    <option>Tatanagar Junction (TATA)</option>
+    <option>Dhanbad Junction (DHN)</option>
+
+    <!-- Punjab -->
+    <option>Amritsar Junction (ASR)</option>
+    <option>Ludhiana Junction (LDH)</option>
+    <option>Jalandhar City (JUC)</option>
+
+    <!-- Haryana -->
+    <option>Ambala Cantt Junction (UMB)</option>
+    <option>Panipat Junction (PNP)</option>
+
+    <!-- Assam -->
+    <option>Guwahati (GHY)</option>
+    <option>Dibrugarh (DBRG)</option>
+    <option>Silchar (SCL)</option>
+
+    <!-- Jammu & Kashmir -->
+    <option>Jammu Tawi (JAT)</option>
+    <option>Shri Mata Vaishno Devi Katra (SVDK)</option>
+
+    <!-- Uttarakhand -->
+    <option>Dehradun (DDN)</option>
+    <option>Haridwar Junction (HW)</option>
+
+    <!-- Goa -->
+    <option>Madgaon Junction (MAO)</option>
+    <option>Vasco da Gama (VSG)</option>
+
+</select>
+
+                </div>
+
+            </div>
+
+            <!-- Row 2 -->
+            <div class="row">
+
+                <div class="input-group">
+
+                    <label>Mobile Number</label>
+
+                    <input
+                        type="tel"
+                        id="mobile"
+                        maxlength="10"
+                        placeholder="+91 Enter Mobile Number"
+                        required>
+
+                </div>
+
+                <div class="input-group">
+
+                    <label>Aadhaar Number</label>
+
+                    <input
+                        type="text"
+                        id="aadhaar"
+                        maxlength="12"
+                        placeholder="Enter Aadhaar Number"
+                        required>
+
+                </div>
+
+            </div>
+
+            <!-- Row 3 -->
+            <div class="row">
+
+                <div class="input-group">
+
+                    <label>Journey Date</label>
+
+                    <input
+                        type="date"
+                        id="date"
+                        required>
+
+                </div>
+
+                <div class="input-group">
+
+                    <label>Departure Time</label>
+
+                    <select id="time" required>
+
+                        <option value="">Select Time</option>
+
+                        <option>06:00 AM</option>
+                        <option>09:30 AM</option>
+                        <option>01:00 PM</option>
+                        <option>05:45 PM</option>
+                        <option>09:00 PM</option>
+
+                    </select>
+
+                </div>
+
+            </div>
+
+            <!-- Row 4 -->
+            <div class="row">
+
+                <div class="input-group">
+
+                    <label>Select Train</label>
+
+                    <select id="train" required>
+
+                        <option value="">Select Train</option>
+
+                    <option value="20607 - Vande Bharat Express">20607 - Vande Bharat Express</option>
+
+<option value="22671 - Tejas Express">22671 - Tejas Express</option>
+
+<option value="12637 - Pandian Express">12637 - Pandian Express</option>
+
+<option value="12675 - Cholan Express">12675 - Cholan Express</option>
+
+<option value="12673 - Cheran Express">12673 - Cheran Express</option>
+
+<option value="12951 - Rajdhani Express">12951 - Rajdhani Express</option>
+
+<option value="12007 - Shatabdi Express">12007 - Shatabdi Express</option>
+
+<option value="12245 - Duronto Express">12245 - Duronto Express</option>
+
+<option value="12671 - Nilgiri Express">12671 - Nilgiri Express</option>
+
+                    </select>
+
+                </div>
+
+                <div class="input-group">
+
+                    <label>Seat Class</label>
+
+                    <select id="seat" required>
+
+                        <option value="">Select Class</option>
+
+                        <option>Sleeper</option>
+                        <option>3A</option>
+                        <option>2A</option>
+                        <option>1A</option>
+                        <option>Chair Car</option>
+
+                    </select>
+
+                </div>
+
+            </div>
+
+            <!-- Row 5 -->
+            <div class="row">
+
+                <div class="input-group">
+
+                    <label>Number of Tickets</label>
+
+                    <select id="tickets" required>
+
+                        <option value="">Select Tickets</option>
+
+                        <option>1</option>
+                        <option>2</option>
+                        <option>3</option>
+                        <option>4</option>
+                        <option>5</option>
+                        <option>6</option>
+                        <option>7</option>
+                        <option>8</option>
+                        <option>9</option>
+                        <option>10</option>
+
+                    </select>
+
+                </div>
+
+                <div class="input-group">
+
+                    <label>Payment Method</label>
+
+                    <div class="payment-options">
+
+                        <label class="pay-box">
+                            <input type="radio" name="payment" value="GPay">
+                            <img src="image/gpay.png" alt="GPay">
+                        </label>
+
+                        <label class="pay-box">
+                            <input type="radio" name="payment" value="Paytm">
+                            <img src="image/paytm.png" alt="Paytm">
+                        </label>
+
+                        <label class="pay-box">
+                            <input type="radio" name="payment" value="PhonePe">
+                            <img src="image/phonepe.png" alt="PhonePe">
+                        </label>
+
+                        <label class="pay-box">
+                            <input type="radio" name="payment" value="Card">
+                            <img src="image/card.png" alt="Card">
+                        </label>
+
+                        <label class="pay-box">
+                            <input type="radio" name="payment" value="Cash">
+                            💵 <span>Cash</span>
+                        </label>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Button -->
+
+            <button
+                type="button"
+                class="pay-btn"
+                onclick="bookTicket()">
+
+                🔒 Confirm & Pay Securely
+
+            </button>
+
+            <p class="secure">
+                🔒 Your payment is protected with 256-bit SSL Encryption.
+            </p>
+
+        </form>
+
+       <div id="result"></div>
+<div id="ticketButtons" class="ticket-buttons" style="display:none;">
+
+    <button onclick="printTicket()" class="print-btn">
+
+        🖨 Print Ticket
+
+    </button>
+
+    <button onclick="downloadTicket()" class="download-btn">
+
+        📄 Download PDF
+
+    </button>
+    <div id="result"></div> 
+
+</div>
+
+<button onclick="window.location.href='history.html'" class="history-btn">
+
+    📜 Booking History
+
+</button>
+    </div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+<script src="script.js"></script>
+</body>
+
+</html>
